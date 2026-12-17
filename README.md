@@ -4,6 +4,8 @@
 
 K1A-em runs [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) locally on Apple silicon. It exports the transformer as a Core AI model in FP16, prefers the Neural Engine for inference, and serves 1024-dimensional unit vectors through a local HTTP endpoint.
 
+Read the [technical article on the Neural Engine port](docs/neural-engine-port.md) for the conversion details, measurements, and deployment limits.
+
 ## Run on a Mac
 
 Use an Apple silicon Mac with macOS 27 or later and Xcode 27 or later. Conversion requires arm64 Python 3.14 and several GB of temporary disk and memory. Serving the converted model requires Swift and Core AI.
