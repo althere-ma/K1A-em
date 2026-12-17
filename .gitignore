@@ -1,0 +1,11 @@
+.build/
+.cache/
+.DS_Store
+.swiftpm/
+.venv/
+__pycache__/
+*.aimodel/
+*.f16
+*.safetensors
+/artifacts/
+/weights/

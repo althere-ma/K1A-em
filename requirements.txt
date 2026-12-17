@@ -1,0 +1,6 @@
+coreai-core==1.0.0
+coreai-torch==0.4.4
+huggingface-hub==0.36.2
+numpy==2.5.5
+torch==2.13.0
+transformers==4.57.3
